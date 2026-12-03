@@ -124,7 +124,7 @@ También permite limpiar los datos del formulario y confirmar la salida del prog
 ![Validación con ErrorProvider](capturas/Validacion.jfif)
 
 ### Resultado del cálculo
-![Resumen de pago](capturas/Calculo.jfif)
+![Resumen de pago](capturas/Calculado.jfif)
 
 ## 8. Conclusión
 
