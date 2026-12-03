@@ -118,13 +118,13 @@ También permite limpiar los datos del formulario y confirmar la salida del prog
 ## 7. Capturas de pantalla
 
 ### Formulario inicial
-![Formulario inicial](capturas/Inicial.Jfif)
+![Formulario inicial](capturas/Inicial.jfif)
 
 ### Validación de datos
-![Validación con ErrorProvider](capturas/validacion.Jfif)
+![Validación con ErrorProvider](capturas/Validacion.jfif)
 
 ### Resultado del cálculo
-![Resumen de pago](capturas/Calculo.Jfif)
+![Resumen de pago](capturas/Calculo.jfif)
 
 ## 8. Conclusión
 
