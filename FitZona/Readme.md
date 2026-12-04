@@ -126,8 +126,4 @@ También permite limpiar los datos del formulario y confirmar la salida del prog
 ### Resultado del cálculo
 ![Resumen de pago](capturas/Calculado.jfif)
 
-## 8. Conclusión
-
-El desarrollo de FitZona permitió aplicar los conocimientos adquiridos en Programación Básica, especialmente el uso de Windows Forms, controles de interfaz gráfica, eventos, estructuras condicionales, validaciones y operaciones matemáticas.
-
-El proyecto demuestra cómo desarrollar una aplicación de escritorio que permite organizar y automatizar el proceso de inscripción mensual de un gimnasio.
+ 
