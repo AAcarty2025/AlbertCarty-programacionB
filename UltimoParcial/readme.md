@@ -5,14 +5,15 @@
 
 - **Nombre:** Albert Alexander Carty
 - **Matrícula:** 2025-2788
+- **Maestro:** Gamalier Reyes
 
 ## Descripción
 
 Aplicación de escritorio desarrollada con Windows Forms y .NET 10 para registrar y calcular reservas de habitaciones de un hotel.
 
-El sistema permite introducir los datos del huésped, seleccionar el tipo de habitación, indicar la habitación y la cantidad de noches. Luego valida la información, calcula el importe, aplica los descuentos correspondientes y suma el ITBIS para obtener el total de la reserva.
+El sistema permite introducir los datos del huésped, seleccionar el tipo de habitación, indicar la habitacion y la cantidad de noches. Luego valida la información, calcula el importe, aplica los descuentos correspondientes y suma el ITBIS para obtener el total de la reserva.
 
-## Tecnologías utilizadas
+## Tecnologias utilizadas
 
 - C#
 - .NET 10
@@ -21,7 +22,7 @@ El sistema permite introducir los datos del huésped, seleccionar el tipo de hab
 
 ## Datos de entrada
 
-El sistema recibe los siguientes datos:
+El sistema recibe los siguientes datos
 
 - **Nombre del huésped:** nombre y apellido del cliente.
 - **Teléfono:** número telefónico de 10 dígitos; también puede utilizar guiones.
@@ -70,7 +71,6 @@ También se muestran mensajes de validación cuando los datos introducidos son i
 
 ## Capturas de pantalla
 
-Añade aquí las capturas de pantalla de la aplicación:
 
 ### Pantalla principal
 
@@ -88,6 +88,4 @@ Añade aquí las capturas de pantalla de la aplicación:
 
 <!-- Agregar captura de los mensajes de validación aquí -->
 
-## Resultado esperado
-
-La aplicación debe permitir registrar reservas correctamente, validar los datos de entrada y mostrar los cálculos en pesos dominicanos con el formato `RD$`.
+ 
